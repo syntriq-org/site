@@ -1,3 +1,7 @@
+# Historical design specification
+
+This document records an earlier proposed architecture, not the current IDE implementation. At IDE commit `773143f`, the workspace assistant uses a local loopback service and the signed-in Codex CLI, with user-reviewed proposals. Consult the IDE source before reusing any proposed contract below.
+
 # Syntriq AI integration and platform contracts
 
 This is an engineering design specification supporting the commercial explanation. It is not evidence that a live AI adapter, complete business backend or every described runtime exists in this repository. This repository serves static product content and illustrative Studio views. The technical reference application remains ChargeWeave.

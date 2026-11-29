@@ -20,10 +20,14 @@ Only root HTML pages, style.css, app.js, sitemap.xml, insights and assets are in
 
 Midnight navy `#090f1a`, teal `#20bbae`, cyan `#31c3ea`. The approved generated logo is displayed through a compact CSS frame; the hero artwork was generated for this site. The favicon is a simplified small-scale rendering of the mark. Assets are stored locally in WebP format.
 
-The Studio interaction is explicitly an illustrative concept, not a product screenshot or live application. Product articles explain the architecture without implementation-status badges. Do not add unverified customer, performance, certification or production-readiness claims.
+The Studio interaction is an illustrative concept, not a product screenshot or live application. Product articles distinguish the IDE prototype and local services from application-host and production responsibilities. Do not add unverified customer, performance, certification or production-readiness claims.
 
 The header shrinks after 35px of scrolling. Entrance motion respects `prefers-reduced-motion`; content remains visible without JavaScript. Navigation and Studio tabs support keyboard use. No lead form is shown until a real contact destination is supplied; the CTA links to the organization.
 
 ## Editorial source and contracts
 
-Edit `content/articles.json`, then run `python3 scripts/build_content.py`. Export PNGs using `bash scripts/render_diagrams.sh` with Inkscape installed. The website itself has no runtime dependencies. GitHub validates generated-output consistency and public links before deploying. See `docs/product-site-plan.md`, `docs/editorial-guide.md` and `docs/ai-integration-contracts.md`.
+Edit `content/articles.json` and the hub definitions in `scripts/build_content.py`, then run `python3 scripts/build_content.py` (on Windows, set `PYTHONUTF8=1`). Export PNGs using `bash scripts/render_diagrams.sh` with Inkscape installed. The website itself has no runtime dependencies. GitHub validates generated-output consistency and public links before deploying. See `docs/product-site-plan.md`, `docs/editorial-guide.md` and `docs/ai-integration-contracts.md`.
+
+## Source verification
+
+The site copy was compared with the local IDE repository at `773143f`. The IDE is a prototype: browser workspace files are virtual, the data runtime is supplied separately, process execution needs a host, and synthetic simulations use configured substitutes. Recheck implementation and boundaries against the IDE source when updating product claims. `docs/ai-integration-contracts.md` is a historical design specification, not a description of the current assistant integration.

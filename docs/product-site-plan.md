@@ -1,3 +1,9 @@
+# Current editorial direction
+
+The public copy describes the IDE prototype and local services as verified against IDE commit `773143f`. Keep the browser-local workspace, explicit model/runtime setup, host-provided process behavior, synthetic simulation assumptions, and user review of AI proposals clear. The retail example illustrates the tooling; do not present a domain application or planned architecture as deployed functionality.
+
+The sections below document the earlier commercial plan and may describe proposed capabilities rather than current implementation.
+
 # Syntriq commercial site and editorial plan
 
 ## Product narrative
