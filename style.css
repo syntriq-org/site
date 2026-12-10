@@ -64,3 +64,9 @@
 .scene-copy p{margin:8px 0;max-width:620px}
 @media(max-width:800px){.parallax-scene{height:70svh;min-height:640px}.scene-copy{left:0;right:0;width:100%;padding:30px 7vw}}
 @media(max-width:600px){.parallax-scene{height:76svh;min-height:640px;max-height:780px}.scene-copy{top:50%;bottom:auto;left:0;right:0;width:100%;padding:24px 23px;transform:translateY(-50%);background:#0b1521;border:0;border-block:1px solid #263d4a}.scene-copy h2{font-size:clamp(32px,8vw,42px);margin:12px 0 8px}.scene-copy p{font-size:14px;line-height:1.55}.scene-index{bottom:16px}}
+
+/* Give the full-width story bands more visual weight than the photo slivers. */
+.scene-copy{min-height:420px;display:flex;flex-direction:column;justify-content:center;padding-block:64px}
+.scene-copy h2{margin-block:20px 14px}
+@media(max-width:800px){.scene-copy{min-height:400px;padding-block:54px}}
+@media(max-width:600px){.scene-copy{min-height:390px;padding-block:42px}.scene-copy h2{margin-block:15px 10px}.parallax-scene{min-height:660px}}
