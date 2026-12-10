@@ -55,3 +55,12 @@
 /* Solid editorial panels over the parallax photo sections. */
 .scene-copy{background:#0b1521;border:1px solid #38515e;backdrop-filter:none;box-shadow:0 22px 65px rgba(0,0,0,.42)}
 @media(max-width:600px){.scene-copy{background:#0b1521;backdrop-filter:none}}
+
+/* Parallax photo slivers behind full-width, opaque story sections. */
+.parallax-scene{height:74svh;min-height:680px;max-height:900px}
+.scene-copy{top:50%;bottom:auto;left:0;right:0;width:100%;max-width:none;padding:34px max(6vw,calc((100vw - 1180px)/2 + 24px));transform:translateY(-50%);background:#0b1521;border:0;border-block:1px solid #263d4a;box-shadow:0 12px 40px rgba(0,0,0,.32);backdrop-filter:none}
+.scene-copy h2,.scene-copy p,.scene-copy .eyebrow,.scene-copy .text-link,.scene-copy .button{max-width:680px}
+.scene-copy h2{font-size:clamp(34px,4vw,54px);margin:14px 0 10px}
+.scene-copy p{margin:8px 0;max-width:620px}
+@media(max-width:800px){.parallax-scene{height:70svh;min-height:640px}.scene-copy{left:0;right:0;width:100%;padding:30px 7vw}}
+@media(max-width:600px){.parallax-scene{height:76svh;min-height:640px;max-height:780px}.scene-copy{top:50%;bottom:auto;left:0;right:0;width:100%;padding:24px 23px;transform:translateY(-50%);background:#0b1521;border:0;border-block:1px solid #263d4a}.scene-copy h2{font-size:clamp(32px,8vw,42px);margin:12px 0 8px}.scene-copy p{font-size:14px;line-height:1.55}.scene-index{bottom:16px}}
