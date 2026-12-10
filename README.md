@@ -26,7 +26,7 @@ The header shrinks after 35px of scrolling. Entrance motion respects `prefers-re
 
 ## Editorial source and contracts
 
-Edit `content/articles.json` and the hub definitions in `scripts/build_content.py`, then run `python3 scripts/build_content.py` (on Windows, set `PYTHONUTF8=1`). Export PNGs using `bash scripts/render_diagrams.sh` with Inkscape installed. The website itself has no runtime dependencies. GitHub validates generated-output consistency and public links before deploying. See `docs/product-site-plan.md`, `docs/editorial-guide.md` and `docs/ai-integration-contracts.md`.
+Public pages are authored in the root HTML files and `insights/`. When adding a page, update the shared navigation, `sitemap.xml`, metadata and internal links. `content/articles.json` supplies the exact infographic source data; `scripts/build_content.py` regenerates SVG diagrams without rewriting public pages. Export PNGs using `bash scripts/render_diagrams.sh` with Inkscape installed. GitHub validates diagram output, public links and asset integrity before deploying. See `docs/product-site-plan.md`, `docs/editorial-guide.md` and `docs/ai-integration-contracts.md`.
 
 ## Source verification
 

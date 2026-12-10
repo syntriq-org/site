@@ -4,7 +4,7 @@
 
 Explain the commercial product through business problems, the system's organising ideas and practical examples. Lead with reader value, then explain the mechanism in plain language. Keep API wire formats, repository milestones and build internals in engineering documentation.
 
-Use a confident product voice without finished/unfinished, prerelease or roadmap badges. Describe architecture accurately; do not invent customer adoption, measured savings, production readiness, certification or product access. ChargeWeave is the concrete domain example. Its application definitions remain distinct from the shared foundation.
+Use a confident product voice. For an explicitly requested roadmap page, date each status and distinguish tested software behavior from production readiness. Describe architecture accurately; do not invent customer adoption, measured savings, certification or product access. ChargeWeave is the concrete domain example. Its application definitions remain distinct from the shared foundation.
 
 ## Article structure
 
@@ -28,11 +28,11 @@ Articles live in insights/ and use the shared stylesheet and progressive enhance
 
 ## Exact explanatory diagram system
 
-The extended series pairs the retained rich brand artwork with exact explanatory diagrams. Source data lives in `content/articles.json`; `scripts/build_content.py` generates the HTML and SVG sources. SVGs are editable and render to 2000 × 1300 PNG plus 1000 × 650 card previews through `scripts/render_diagrams.sh` (Inkscape). Retain navy, teal, cyan, subtle grid depth and layered panels. Six large labelled areas use a serpentine reading order; dashed feedback paths are reserved for engineering loops. Labels use DejaVu Sans, at least 25px for supporting information in the full-size source. Do not put prose inside diagrams.
+The extended series pairs the retained rich brand artwork with exact explanatory diagrams. Source data lives in `content/articles.json`; `scripts/build_content.py` generates SVG sources only. Public HTML is authored directly in the page files and is not rewritten by the diagram builder. SVGs are editable and render to 2000 × 1300 PNG plus 1000 × 650 card previews through `scripts/render_diagrams.sh` (Inkscape). Retain navy, teal, cyan, subtle grid depth and layered panels. Six large labelled areas use a serpentine reading order; dashed feedback paths are reserved for engineering loops. Labels use DejaVu Sans, at least 25px for supporting information in the full-size source. Do not put prose inside diagrams.
 
 The original generated editorial illustrations remain available in assets/insights; no logo is recreated. Exact diagrams are authored as vectors because relationships, ordering and labels must remain controlled. Each diagram has an accessible HTML equivalent and an image description. Do not crop diagram previews.
 
-Source changes: edit content/articles.json, run `python3 scripts/build_content.py`, then render changed diagram PNGs. Inspect the PNG output before committing. The website is buildless; GitHub only regenerates HTML/SVG to detect drift and validates the committed PNGs. Internal source/docs/scripts are excluded from the published artifact.
+Source changes: edit content/articles.json, run `python3 scripts/build_content.py`, then render changed diagram PNGs. Inspect the PNG output before committing. The website is buildless; GitHub regenerates SVGs to detect drift and validates authored HTML and committed PNGs. Internal source/docs/scripts are excluded from the published artifact.
 
 ## Infographics within articles
 
