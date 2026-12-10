@@ -51,3 +51,7 @@
 .scene-glass-atrium .parallax-photo{object-position:center 55%}
 @media(max-width:600px){.scene-glass-atrium .parallax-photo{object-position:center 52%}}
 
+
+/* Solid editorial panels over the parallax photo sections. */
+.scene-copy{background:#0b1521;border:1px solid #38515e;backdrop-filter:none;box-shadow:0 22px 65px rgba(0,0,0,.42)}
+@media(max-width:600px){.scene-copy{background:#0b1521;backdrop-filter:none}}
