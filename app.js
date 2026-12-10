@@ -12,6 +12,10 @@ if (parallaxImages.length && !reduceMotion.matches) {
     parallaxImages.forEach(image => {
       const rect = image.parentElement.getBoundingClientRect();
       if (rect.bottom < -120 || rect.top > viewportHeight + 120) return;
+      if (rect.height < 560) {
+        image.style.removeProperty('--parallax-offset');
+        return;
+      }
       const speed = Number(image.dataset.parallax) || 0.1;
       const distanceFromCenter = rect.top + rect.height / 2 - viewportHeight / 2;
       image.style.setProperty('--parallax-offset', `${-distanceFromCenter * speed}px`);
