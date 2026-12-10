@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>RaftDB roadmap — Sentrilis™</title>
+  <meta name="description" content="See what is verified in RaftDB today and the work continuing across ontology, workflow integration and governed AI.">
+  <meta name="theme-color" content="#090f1a">
+  <link rel="canonical" href="https://sentrilis.com/roadmap.html">
+  <meta property="og:title" content="RaftDB roadmap">
+  <meta property="og:description" content="A verified temporal database engine, with ontology and workflow capabilities continuing to grow around it.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sentrilis.com/roadmap.html">
+  <meta property="og:image" content="https://sentrilis.com/assets/hero.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header id="header">
+    <div class="nav-wrap">
+      <a class="brand" href="index.html" aria-label="Sentrilis™ home"><img class="brand-logo" src="assets/sentrilis-logo.png" alt="Sentrilis" width="2172" height="724"><sup class="brand-tm" aria-hidden="true">™</sup></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="navigation">Menu <span>☰</span></button>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="platform.html">Platform</a><a href="ai-studio.html">AI &amp; Studio</a><a href="applications.html">Applications</a><a href="insights/index.html">Insights</a><a href="architecture.html">How it works</a><a href="roadmap.html" aria-current="page">Roadmap</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="container article-heading roadmap-heading">
+      <div class="eyebrow">SENTRILIS™ / RAFTDB</div>
+      <h1>A verified database engine.<br><em>A bigger platform in progress.</em></h1>
+      <p class="article-deck">RaftDB provides the temporal data foundation. The roadmap now extends that foundation into richer business ontologies, workflow design and governed AI access.</p>
+      <p class="roadmap-asof">Engineering status · 10 December 2026</p>
+      <div class="topic-links"><a href="#complete">Verified foundations</a><a href="#building">Building now</a><a href="#next">What comes next</a></div>
+    </section>
+    <section class="container roadmap-intro">
+      <div class="roadmap-intro-copy"><span class="eyebrow">THE ENGINE</span><h2>The database engine is in place for its verified scope.</h2><p>RaftDB combines replicated commits, temporal records and query execution in a shared C++ engine. Core, Chromium and Wasmer checks have verified the supported engine capabilities. The remaining roadmap builds semantic, process and AI product experiences on top.</p></div>
+      <div class="roadmap-coordinate"><span class="roadmap-coordinate-mark">R</span><div><b>RaftDB</b><small>Temporal data · replicated state · query contracts</small></div><i>→</i><div><b>Sentrilis™</b><small>Business meaning · coordinated work · explainable insight</small></div></div>
+    </section>
+    <section class="container roadmap-section" id="complete">
+      <div class="roadmap-section-head"><span class="eyebrow">01 / VERIFIED FOUNDATIONS</span><h2>What is already working</h2><p>These are implemented capabilities with passing software checks for their documented scope.</p></div>
+      <div class="roadmap-cards">
+        <article class="roadmap-card complete"><span class="roadmap-status"><i></i> VERIFIED</span><h3>Temporal database engine</h3><p>Replicated writes, persistence, snapshots and temporal SQL. Query the current state or ask what was valid at a business time and what had been recorded at a particular revision.</p><div class="roadmap-tags"><span>Raft consensus</span><span>Bitemporal queries</span><span>Recovery</span></div></article>
+        <article class="roadmap-card complete"><span class="roadmap-status"><i></i> VERIFIED</span><h3>Portable runtime</h3><p>The shared C++ engine is exercised natively, in Chromium WebAssembly and with Wasmer. Cross-target checks cover supported query, write, temporal and authorization behavior.</p><div class="roadmap-tags"><span>Native</span><span>Chromium</span><span>Wasmer</span></div></article>
+        <article class="roadmap-card complete"><span class="roadmap-status"><i></i> VERIFIED</span><h3>Versioned GraphQL and TypeScript SDK</h3><p>Generated schemas, typed clients, nested temporal reads, pagination and atomic nested writes provide an application interface over the published model.</p><div class="roadmap-tags"><span>Phases 6.1–6.4</span><span>Typed scalars</span><span>Compatibility contracts</span></div></article>
+        <article class="roadmap-card complete"><span class="roadmap-status"><i></i> VERIFIED BASELINE</span><h3>Identity and access controls</h3><p>Authentication, policy enforcement, dynamic membership, enrollment and recovery have software verification across supported targets. This is a development baseline, not a production security certification.</p><div class="roadmap-tags"><span>Tenant and row policies</span><span>Authenticated membership</span><span>Recovery</span></div></article>
+      </div>
+    </section>
+    <section class="roadmap-band" id="building">
+      <div class="container roadmap-section">
+        <div class="roadmap-section-head"><span class="eyebrow">02 / EXTENDING THE MODEL</span><h2>Where development is focused</h2><p>Ontology and workflow features are being added in versioned, testable increments.</p></div>
+        <div class="roadmap-lanes">
+          <article class="roadmap-lane"><div class="roadmap-lane-index">A</div><div><span class="roadmap-status active"><i></i> IN PROGRESS</span><h3>Temporal ontology and ingestion</h3><p>Versioned definitions, typed values, named relationships, inference, impact previews, migrations, RDF exchange and permission-scoped MCP memory are implemented in increments. The SHACL profile remains deliberately bounded; broader OWL/SHACL coverage and optional SPARQL are still open.</p><a class="text-link" href="platform.html">Explore the platform model ↗</a></div></article>
+          <article class="roadmap-lane"><div class="roadmap-lane-index">B</div><div><span class="roadmap-status active"><i></i> IN PROGRESS</span><h3>Workflow engine integration</h3><p>The workflow runtime is being reconciled with current RaftDB. Full OMG BPMN 2.0.2 conformance and product integration are not yet claimed. The editor, ontology bindings, durable decision evidence and live-case connections follow this integration.</p><a class="text-link" href="architecture.html">See how the platform fits together ↗</a></div></article>
+          <article class="roadmap-lane"><div class="roadmap-lane-index">C</div><div><span class="roadmap-status planned"><i></i> NEXT</span><h3>Governed AI over live work</h3><p>Connect an authorized assistant to current workflow cases, recorded decisions and historical evidence. Start with read and explain tools; add reviewed action proposals only after the workflow and authorization contracts are in place.</p><a class="text-link" href="ai-studio.html">Explore AI with application context ↗</a></div></article>
+        </div>
+      </div>
+    </section>
+    <section class="container roadmap-section" id="next">
+      <div class="roadmap-section-head"><span class="eyebrow">03 / VALIDATION STILL OPEN</span><h2>Operational proof remains part of the roadmap</h2><p>Software checks establish repeatable behavior within the tested setup. They do not replace validation under real deployment conditions.</p></div>
+      <div class="roadmap-proof-grid">
+        <article><span>01</span><h3>Multi-host operation</h3><p>Run physical hosts across separate machines and networks, and verify membership, failover, catch-up and historical reads under real network conditions.</p><small>Parked until dedicated hosts are available</small></article>
+        <article><span>02</span><h3>Power-loss recovery</h3><p>Interrupt power at controlled points, then verify durable commits, recovery, snapshots and identity fencing after restart.</p><small>Parked until a power-controlled lab is available</small></article>
+        <article><span>03</span><h3>Production acceptance</h3><p>Complete independent security review, operational hardening and production acceptance for the vault and deployment environment.</p><small>Separate from the verified engine baseline</small></article>
+      </div>
+    </section>
+    <section class="container roadmap-close">
+      <div class="eyebrow">THE DIRECTION</div><h2>Business knowledge that keeps its history—and can be used responsibly.</h2><p>RaftDB is the temporal data engine within a larger Sentrilis™ direction. Ontologies describe business meaning; GraphQL makes that model usable to applications; workflows coordinate changes; governed MCP tools let AI inspect evidence and propose bounded actions.</p><a class="button primary" href="platform.html">Explore the platform <span>↗</span></a>
+      <p class="roadmap-note">Roadmap status describes verified engineering work as of 10 December 2026. Planned integrations and parked physical validation are not represented as delivered product capabilities.</p>
+    </section>
+  </main>
+  <footer><div class="container footer-inner"><a class="brand" href="index.html" aria-label="Sentrilis™ home"><img class="brand-logo" src="assets/sentrilis-logo.png" alt="Sentrilis" width="2172" height="724"><sup class="brand-tm" aria-hidden="true">™</sup></a><span>Connected data. Coordinated processes.</span><small>© <span id="year">2026</span> Sentrilis™</small></div></footer>
+</body>
+</html>

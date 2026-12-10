@@ -1,4 +1,4 @@
-# Syntriq public website
+# Sentrilis™ public website
 
 A standalone commercial presentation site, separate from the product source. Plain HTML, CSS and JavaScript; no runtime dependencies, analytics cookies or build tooling.
 
@@ -12,13 +12,13 @@ Run `node --check app.js` and `python3 scripts/validate.py`.
 
 ## GitHub Pages
 
-In repository Settings → Pages, select **GitHub Actions** as the source. The `Validate and deploy website` workflow validates every push/PR and deploys pushes to `main`. Expected URL: https://syntriq-org.github.io/site/
+In repository Settings → Pages, select **GitHub Actions** as the source. The `Validate and deploy website` workflow validates every push/PR and deploys pushes to `main`. Deployment URL is configured by the organization.
 
 Only root HTML pages, style.css, app.js, sitemap.xml, insights and assets are included in the deployment. Relative URLs support both the `/site/` project path and a future custom domain.
 
 ## Brand and content
 
-Midnight navy `#090f1a`, teal `#20bbae`, cyan `#31c3ea`. The approved generated logo is displayed through a compact CSS frame; the hero artwork was generated for this site. The favicon is a simplified small-scale rendering of the mark. Assets are stored locally in WebP format.
+Midnight navy `#090f1a`, teal `#20bbae`, cyan `#31c3ea`. The official Sentrilis™ logo is stored locally in assets/sentrilis-logo.png and displayed with its ™ word mark; the hero artwork was generated for this site. The multi-size ICO favicon uses the full Sentrilis™ wordmark. Assets are stored locally in WebP format.
 
 The Studio interaction is an illustrative concept, not a product screenshot or live application. Product articles distinguish the IDE prototype and local services from application-host and production responsibilities. Do not add unverified customer, performance, certification or production-readiness claims.
 
@@ -26,7 +26,7 @@ The header shrinks after 35px of scrolling. Entrance motion respects `prefers-re
 
 ## Editorial source and contracts
 
-Edit `content/articles.json` and the hub definitions in `scripts/build_content.py`, then run `python3 scripts/build_content.py` (on Windows, set `PYTHONUTF8=1`). Export PNGs using `bash scripts/render_diagrams.sh` with Inkscape installed. The website itself has no runtime dependencies. GitHub validates generated-output consistency and public links before deploying. See `docs/product-site-plan.md`, `docs/editorial-guide.md` and `docs/ai-integration-contracts.md`.
+Public pages are authored in the root HTML files and `insights/`. When adding a page, update the shared navigation, `sitemap.xml`, metadata and internal links. `content/articles.json` supplies the exact infographic source data; `scripts/build_content.py` regenerates SVG diagrams without rewriting public pages. Export PNGs using `bash scripts/render_diagrams.sh` with Inkscape installed. GitHub validates diagram output, public links and asset integrity before deploying. See `docs/product-site-plan.md`, `docs/editorial-guide.md` and `docs/ai-integration-contracts.md`.
 
 ## Source verification
 
