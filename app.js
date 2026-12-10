@@ -2,39 +2,6 @@ const header = document.querySelector('#header');
 const updateHeader = () => header.classList.toggle('compact', window.scrollY > 35);
 window.addEventListener('scroll', updateHeader, { passive: true });
 updateHeader();
-const parallaxImages = [...document.querySelectorAll('[data-parallax]')];
-const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-if (parallaxImages.length && !reduceMotion.matches) {
-  let parallaxFrame = 0;
-  const updateParallax = () => {
-    parallaxFrame = 0;
-    const viewportHeight = window.innerHeight;
-    parallaxImages.forEach(image => {
-      const rect = image.parentElement.getBoundingClientRect();
-      if (rect.bottom < -120 || rect.top > viewportHeight + 120) return;
-      if (rect.height < 560) {
-        image.style.removeProperty('--parallax-offset');
-        return;
-      }
-      const speed = Number(image.dataset.parallax) || 0.1;
-      const distanceFromCenter = rect.top + rect.height / 2 - viewportHeight / 2;
-      image.style.setProperty('--parallax-offset', `${-distanceFromCenter * speed}px`);
-    });
-  };
-  const requestParallax = () => {
-    if (!parallaxFrame) parallaxFrame = requestAnimationFrame(updateParallax);
-  };
-  window.addEventListener('scroll', requestParallax, { passive: true });
-  window.addEventListener('resize', requestParallax, { passive: true });
-  reduceMotion.addEventListener('change', () => {
-    if (reduceMotion.matches) {
-      window.removeEventListener('scroll', requestParallax);
-      window.removeEventListener('resize', requestParallax);
-      parallaxImages.forEach(image => image.style.removeProperty('--parallax-offset'));
-    }
-  });
-  requestParallax();
-}
 const toggle = document.querySelector('.menu-toggle');
 const nav = document.querySelector('#navigation');
 function closeMenu() { toggle.setAttribute('aria-expanded', 'false'); nav.classList.remove('open'); }
